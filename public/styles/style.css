@@ -1,0 +1,270 @@
+* {
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+}
+
+.header {
+    border-bottom: solid 2px;
+    color: #69BED0;
+    height: 80px;
+    /* display: flex;
+    flex-direction: row;
+    align-items: center; */
+    background-color: black;
+    
+}
+
+input::placeholder{
+    display: flex;
+    text-align: center;
+    flex-direction: row;
+    align-items: center;
+    justify-items: center;
+}
+
+.header>.container {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    
+    height: 80px;
+
+}
+
+
+h2 {
+    color: #E26D93;
+}
+
+.titulo {
+    padding: 10px;
+    padding-left: 20px;
+    align-self: flex-start;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    border: none;
+    height: 80px;
+    color: #69BED0;
+}
+
+.campo>span {
+    color: #E26D93;
+}
+
+.login>.container {
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    margin-top: 0px;
+    /* border: 2px; */
+}
+
+.navbar {
+    border: none;
+    display: flex;
+    align-self: center;
+    justify-content: flex-end;
+    flex-direction: row;
+    gap: 30px;
+    margin-right: 8px;
+    width: 1000px;
+    
+}
+.navbar li a, li{
+    color: rgb(249, 192, 22);
+    
+    font-size: 15px;
+    text-decoration: none;
+    transition: 0.5s;
+    display: flex;
+
+}
+
+.login {
+    background-image: url("../assets/imgs/bg-jelly-fish-para_outras_pags.png") ; 
+    background-size: cover;
+    width: 1272px;
+    height: 550px;
+    border: solid 2px;
+    display: flex;
+    align-items: row;
+    flex-direction: center;
+    justify-content: center;
+
+}
+
+
+.card-login {
+    border: solid 1px;
+    background-color: #E5E5E5;
+    border-radius: 11px;
+    width: 600px;
+    height: 250px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+}
+
+.card {
+    display: flex;
+    justify-content: column;
+    align-items: center;
+    flex-direction: column;
+}
+
+.formulario {
+
+    width: 600px ;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+}
+
+#senha_input {
+    border: solid 2px;
+    color: #69BED0;
+    border-radius: 5px;
+    width: 400px;
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+#email_input {
+    border: solid 2px;
+    color: #69BED0;
+    border-radius: 5px;
+    width: 400px;
+    height: 30px;
+}
+
+.campo {
+    width: 410px;
+    height: 60px;
+    display: flex;
+    align-items: column;
+    flex-direction: column;
+}
+
+.botao {
+    width: 105px;
+    height: 27px;
+    align-self: center;
+    color: white;
+    background-color: #EF135B;
+    border-radius: 5px;
+    border: none;
+}
+
+
+
+
+.card-cadastro {
+    border: solid 1px;
+    background-color: #E5E5E5;
+    border-radius: 11px;
+    width: 550px;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+#codigo_input{
+    border: solid 2px;
+    color: #69BED0;
+    border-radius: 5px;
+    width: 400px;
+    height: 30px;
+}
+
+#nome_input{
+    border: solid 2px;
+    color: #69BED0;
+    border-radius: 5px;
+    width: 400px;
+    height: 30px;
+}
+#confirmacao_senha_input{
+    border: solid 2px;
+    color: #69BED0;
+    border-radius: 5px;
+    width: 400px;
+    height: 30px;
+}
+.footer{
+border: solid 1px color#69BED0;
+display: flex;
+background-color: #69BED0;
+
+}
+h4{
+    color: #69BED0;
+}
+.version{
+    color: #69BED0;
+}
+
+.banner{
+ background-image: url("../assets/imgs/bg-jelly-fish-para_outras_pags.png") ;    
+    background-size: cover;
+    height: 490px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.banner>.container{
+    /* border: solid 1px white;
+    width: 100px;
+    height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: xx-large; */
+    width: 20%;
+    margin-right: 20%;
+    position: absolute;
+    color: white;
+    font-size: 40px;
+}
+
+.banner .container p span{
+    font-weight: bolder;
+    color: white;
+}
+ .social{
+    background-color: #E5E5E5;
+ }
+ .social .container .boxes .box h4{
+    color: #E26D93;
+ }
+.boxes{
+border: solid 1px;
+display: flex;
+justify-content: space-evenly;
+
+}
+
+.box{
+    
+    width: 300px;
+    height: 300px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+.box img{
+    width: 110px;
+}
+
